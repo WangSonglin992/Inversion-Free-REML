@@ -1,0 +1,60 @@
+Selected lines from fit_ifreml_diagnostic.log.
+
+RelationshipModel : ABLUP
+
+[1] RUN CONFIGURATION
+TraitCount                           : 2
+
+[2] DATA AUDIT
+PhenotypeRows                 : 168
+Individuals                   : 60
+TraitObservationCountTotal    : 336
+TraitObservationCountPerTrait : [168, 168]
+
+[3] MODEL SPECIFICATION
+FixedEffectColumnsPerTrait               : [[2], [2]]
+CovariateColumnsPerTrait                 : [[], []]
+AdditionalRandomEffectSlotsPerTrait      : [[1], [1]]
+ResidualUnit                             : record
+InitialCovarianceStructures              : [residual=full, animal=full, PE=diagonal]
+
+[4] RELATIONSHIP CONSTRUCTION
+Stage=relationship_setup | Status=started | RelationshipModel=ABLUP
+Stage=pedigree_inbreeding | Status=started | Individuals=60
+Stage=pedigree_inbreeding | Status=completed | ElapsedSec=2.46251 | MeanInbreeding=0
+Stage=relationship_setup | Status=completed | Representation=explicit | ElapsedSec=3.5488
+
+[5] REML AND SOLVER CONFIGURATION
+TraceMode                                     : deterministic_sparse_mme
+
+[6] OUTER ITERATIONS
+Method	Iter	State	LogL_est	SE_LogL	Score	ScoreSE	ScoreBound	EtaRelStep	Probes	SolveCount	PCGIterationSum	TrueRelativeResidualMax	GeneralConverged	StrictConverged	Status	ElapsedSec	t1_V(animal)	t1_V(PE)	t1_V(e)	t2_V(animal)	t2_V(PE)	t2_V(e)	t1:t2_COV(animal)	t1:t2_COV(e)
+EAI	1	evaluated	NA	NA	5.915e+00	5.136e-01	6.591e+00	3.179e-01	20	29	0	1.130e-15	no	no	accepted	0.43	0.54166312	0.05416631	1.20971430	0.33310054	0.03331005	0.74392454	0.00000000	0.00000000
+EAI	2	evaluated	NA	NA	4.254e+00	5.231e-01	4.999e+00	2.486e-01	20	29	0	3.420e-15	no	no	accepted	0.07	0.65837846	0.21965523	0.94226381	0.30939294	0.04739934	0.74107779	0.00754233	0.04997445
+EAI	3	evaluated	NA	NA	1.078e+00	5.550e-01	2.015e+00	2.923e-01	20	29	0	4.513e-15	no	no	accepted	0.06	1.12300115	0.16326204	0.62786819	0.26710995	0.07456607	0.74575655	0.07308492	0.11367806
+EAI	4	evaluated	NA	NA	2.722e-01	5.628e-01	1.298e+00	0.000e+00	20	29	0	4.653e-15	no	no	gradient_below_noise_floor	0.06	1.28033629	0.06038819	0.67434660	0.27731014	0.06218324	0.74205144	0.07545321	0.10520328
+
+[7] CONVERGENCE
+GeneralConverged                     : no
+StrictConverged                      : no
+ConvergenceReason                    : accepted_gradient_noise_floor_stop
+OuterIterationCount                  : 4
+
+[8] FINAL ESTIMATES
+t1_V(animal)             : 1.28034
+t1_V(PE)                 : 0.0603882
+t1_V(e)                  : 0.674347
+t2_V(animal)             : 0.27731
+t2_V(PE)                 : 0.0621832
+t2_V(e)                  : 0.742051
+t1:t2_COV(animal)        : 0.0754532
+t1:t2_COV(e)             : 0.105203
+t1_h2                    : 0.63538
+t1_repeatability         : 0.665348
+t2_h2                    : 0.256402
+t2_repeatability         : 0.313897
+
+[9] OUTPUTS AND RESOURCES
+FinalSolveTrueRelativeResidualMax          : 1.02849e-15
+RunStatus          : completed
+ElapsedSec         : 4.42942

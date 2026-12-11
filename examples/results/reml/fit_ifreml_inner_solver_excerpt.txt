@@ -1,0 +1,38 @@
+Selected lines from fit_ifreml_inner_solver.log.
+
+ParentProgram          : IF-REML
+AnalysisType           : multi-trait
+RelationshipModel      : ABLUP
+Algorithm              : ABLUP (Pedigree A-inverse AI-REML)
+
+GEOMETRY GEO-000001
+RouteSelected        : exact_sparse_mme
+SolverMethod         : SparseDirect
+MatrixRepresentation : Explicit sparse MME
+TraitCount           : 2
+MMEDimension         : 238
+RelativeTolerance    : 1e-07
+ThreadsEffective     : 1
+TrueRelResidualMax : 1.13029e-15
+StopReason         : continue
+TrueRelResidualMax : 3.42011e-15
+StopReason         : continue
+TrueRelResidualMax : 4.51256e-15
+StopReason         : continue
+TrueRelResidualMax : 4.6528e-15
+StopReason         : gradient_below_noise_floor
+
+SOLVE SOLVE-000117
+Purpose            : accepted_covariance_final_solution
+RequestedRtol      : 1e-07
+SolverFamily       : sparse_direct
+RouteSelected      : exact_sparse_mme
+SolverInfo         : 0
+Iterations         : 0
+TrueRelResidualMax : 1.02849e-15
+SolveStatus        : CONVERGED
+StopReason         : final_target_met
+
+INNER SOLVER COMPLETION
+InnerSolverStatus      : COMPLETED
+TotalElapsedSec        : 4.42419

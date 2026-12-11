@@ -1,0 +1,5 @@
+iteration,score_norm,rel_step,loglik,score_max_abs,accepted,step_scale,backtrack_count,damping,trace_n_probes,score_se_norm,score_se_max,probe_expansions,loglik_standard_error,loglik_delta,loglik_delta_standard_error,objective_route,relationship_constant_included,score_uncertainty_norm,generalized_converged,strict_converged,converged,stop_reason
+0,5.9146837566,0.3179073318,,42.7137334712,True,1.0000000000,0,0.0100000000,20,0.5136032517,3.0786147073,0,,,,,False,6.5910844677,False,False,False,continue
+1,4.2537258577,0.2485578437,,31.2140476564,True,1.0000000000,0,0.0020000000,20,0.5230655002,2.9671813803,0,,,,,False,4.9990490219,False,False,False,continue
+2,1.0784314651,0.2923484259,,7.8418086080,True,1.0000000000,0,0.0004000000,20,0.5550466838,2.9219526927,0,,,,,False,2.0152209629,False,False,False,continue
+3,0.2721890739,0.0000000000,,2.0488474625,False,0.0000000000,0,0.0000800000,20,0.5627874771,2.9372721648,0,,,,,False,1.2981293211,False,False,False,gradient_below_noise_floor

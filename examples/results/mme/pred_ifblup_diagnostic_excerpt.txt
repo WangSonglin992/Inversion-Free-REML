@@ -1,0 +1,40 @@
+Selected lines from pred_ifblup_diagnostic.log.
+
+AnalysisType      : Multi-trait
+RelationshipModel : ABLUP
+AnalysisType      : Multi-trait
+RelationshipModel : ABLUP
+SolverMethod      : Implicit
+
+[4] INPUT DATA AND ALIGNMENT
+IndividualCount   : 60
+
+[5] MODEL SPECIFICATION
+TraitCount       : 2
+RelationshipModel : ABLUP
+SolverMethod      : Implicit
+TraitCount           : 2
+RecordCount          : 336
+IndividualCount      : 60
+
+[8] SOLVER ROUTE AND PRECONDITIONER
+SolverMethod         : Implicit
+RouteSelected        : legacy_multi_trait_if_pcg
+SolverFamily         : IF-PCG
+PreconditionerType   : _CustomLinearOperator
+
+[9] LINEAR SOLVE
+RequestedRtol     : 1e-06
+EffectiveRtol     : 1e-06
+Stage	TargetRtol	BaseBudget	Iterations	SolverInfo	TrueRelResMax	Status	StopReason	ElapsedSec
+1	0.001	3750	17	NA	NA	completed	stage_completed	NA
+2	1e-05	5250	20	NA	NA	completed	stage_completed	NA
+3	1e-06	6000	8	0	6.4686e-07	converged	final_target_met	NA
+TotalIterations    : 45
+ReportedSolverInfo : 0
+TrueRelResidualMax : 6.4686e-07
+SolveStatus        : CONVERGED
+StopReason         : final_target_met
+
+[12] RUN COMPLETION
+RunStatus       : COMPLETED

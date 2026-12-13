@@ -80,6 +80,8 @@ AI-REML and EM-REML are available for all three animal-model families. The trace
 
 ## Supported platforms and downloads
 
+The GitHub distribution of IF-REML and IF-MME accepts up to 30,000 genotyped samples per PLINK input. Please contact the development team for larger analyses.
+
 Download the base archive and its dependency file from the repository's **Releases** page. Each base archive contains both programs and supports CPU execution. GPU support requires the relevant driver and optional addon.
 
 | Platform | Base archive | CPU dependencies | Optional GPU execution |

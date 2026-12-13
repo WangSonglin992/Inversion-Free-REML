@@ -80,6 +80,8 @@ AI-REML 和 EM-REML 均支持下列三类动物模型。具体迹计算与线性
 
 ## 支持的平台与下载
 
+GitHub 发布的 IF-REML 和 IF-MME 每份 PLINK 输入最多支持 30,000 个分型样本。更大规模的分析请联系开发团队。
+
 从 GitHub 仓库的 **Releases** 页面下载对应平台的基础包和依赖文件。每个基础包都包含 ifreml 和 ifmme，并支持 CPU 计算。GPU 计算需要安装对应的驱动和可选 GPU 依赖。
 
 | 平台 | 基础包 | CPU 依赖 | 可选 GPU |

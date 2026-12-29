@@ -1,0 +1,33 @@
+IF-REML and IF-MME Academic / Non-Commercial Binary License
+Copyright (c) 2026 Songlin Wang, Xidi Yang, Mailin Gan, Linyuan Shen, and Li Zhu
+State Key Laboratory of Swine and Poultry Breeding Industry,
+College of Animal Science and Technology, Sichuan Agricultural University, China.
+All rights reserved.
+
+1. Academic and Non-Commercial Use
+Permission is granted, free of charge, to download and run the precompiled
+IF-REML and IF-MME binary packages, documentation, and benchmark scripts
+provided in this repository solely for non-commercial academic research,
+teaching, and peer review or reproduction of published results.
+
+2. Restrictions
+Source code is not licensed under this agreement. Without prior written
+permission from the copyright holders, you may not:
+  (a) use the software in commercial breeding operations or fee-for-service
+      evaluations;
+  (b) redistribute, sublicense, sell, or host the binary packages as part of
+      a third-party product or service; or
+  (c) decompile, disassemble, or reverse-engineer the distributed binaries.
+
+3. Large-Scale and Commercial Licensing
+The public GitHub distribution supports up to 30,000 genotyped animals per
+PLINK input. For larger-scale academic collaborations or commercial licenses,
+please contact the corresponding authors (shenlinyuan@sicau.edu.cn;
+zhuli@sicau.edu.cn).
+
+4. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THE SOFTWARE.

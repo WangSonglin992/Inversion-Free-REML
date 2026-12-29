@@ -373,7 +373,7 @@ These controls adjust the outer variance-component fit. The inner linear-solve r
 | `--ai-parameter-stationary-patience N` | `10` | Number of consecutive accepted updates required to trigger the multi-trait parameter-stationarity stop. |
 | `--ai-parameter-stationary-round-cap N` | `60` | Multi-trait parameter-stationarity safeguard. It can stop the run at this many outer rounds when the value is smaller than `--ai-maxit`. |
 | `--ai-parameter-stationary-abs-floor-ratio X` | `1e-6` | Scale-aware absolute floor used when assessing relative change in components near zero. |
-| `--ai-gradient-snr-stop {on,off}` | Multi-trait AI-REML: `on` | On stochastic routes, checks each free parameter direction using `abs(score_i) / SE_i`. If every direction is below the configured threshold, the update is declined. The fit can request additional probes. It stops with `converged=false` when the consecutive-round requirement is met or the probe budget is exhausted. |
+| `--ai-gradient-snr-stop {on,off}` | Multi-trait AI-REML: `on` | On stochastic routes, checks each free parameter direction using `abs(score_i) / SE_i`. If every direction is below the configured threshold, the update is declined. The fit can request additional probes. Reaching the required number of consecutive decisions or exhausting the probe budget at the noise floor records general convergence. |
 | `--ai-gradient-snr-ratio R` | `2.0` | Signal-to-noise threshold for the directional gradient gate. |
 | `--ai-gradient-snr-patience N` | `10` | Consecutive noise-floor decisions required before stopping when probe budget remains. |
 
@@ -702,7 +702,7 @@ To use that animal block as `G0` in IF-MME, mirror `0.0754532130` into both off-
 | REML **RUN CONFIGURATION**, **DATA AUDIT**, **MODEL SPECIFICATION** | The requested analysis, loaded records, individual and trait counts, and model effects. |
 | REML **RELATIONSHIP CONSTRUCTION**, **REML AND SOLVER CONFIGURATION** | Relationship inputs and construction stages, estimation method, selected trace route, and solver settings. |
 | REML **OUTER ITERATIONS** | Parameter states over the fit, score and its uncertainty, the number of stochastic probes, solve work, relative residuals, and iteration time. `NA` marks unavailable fields. |
-| REML **CONVERGENCE**, **FINAL ESTIMATES**, **OUTPUTS AND RESOURCES** | The stop reason and convergence flags, estimated components, output paths, and resource use. `RunStatus=completed` records completion. `StrictConverged` reports whether strict REML criteria were met. |
+| REML **CONVERGENCE**, **FINAL ESTIMATES**, **OUTPUTS AND RESOURCES** | The stop reason and convergence flags, estimated components, output paths, and resource use. `RunStatus=completed` records completion. `GeneralConverged` reports convergence of the point estimates. `StrictConverged` reports whether strict REML criteria were met. |
 | REML inner solver log | The linear systems solved during estimation and final prediction, solver routes, and solve quality. |
 | MME **PARAMETER CARD**, **INPUT DATA AND ALIGNMENT**, **MODEL SPECIFICATION** | The supplied settings, individual matching, and effects used to build the equations. |
 | MME **SOLVER ROUTE AND PRECONDITIONER**, **LINEAR SOLVE**, **SOLUTION AND VALIDATION** | The solver used, iteration count, residual tolerance and measured residual, and `SolveStatus`. |

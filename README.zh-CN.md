@@ -385,7 +385,7 @@ IF-REML 的列号从 1 开始。表型文件需有表头，个体 ID 在第 1 �
 | `--ai-parameter-stationary-patience N` | `10` | 触发多性状参数平稳停止所需的连续接受更新次数。 |
 | `--ai-parameter-stationary-round-cap N` | `60` | 多性状参数平稳策略的轮次上限。只有它小于 `--ai-maxit` 时才可能提前触发。 |
 | `--ai-parameter-stationary-abs-floor-ratio X` | `1e-6` | 评估接近零的方差或协方差分量相对变化时使用的尺度自适应绝对下限比例。 |
-| `--ai-gradient-snr-stop {on,off}` | 多性状 AI-REML：`on` | 随机迹路线下按自由参数方向计算 `abs(score_i) / SE_i`。所有方向均低于阈值时拒绝该步，并可请求新增探针。连续达到噪声下限的轮数阈值，或用完探针预算时停止，记为 `converged=false`。 |
+| `--ai-gradient-snr-stop {on,off}` | 多性状 AI-REML：`on` | 随机迹路线下按自由参数方向计算 `abs(score_i) / SE_i`。所有方向均低于阈值时拒绝该步，并可请求新增探针。连续达到噪声下限的轮数满足要求，或在噪声下限处用完探针预算时，按一般收敛停止。 |
 | `--ai-gradient-snr-ratio R` | `2.0` | 方向得分噪声比的停止阈值。 |
 | `--ai-gradient-snr-patience N` | `10` | 探针预算尚未耗尽时，达到噪声下限停止所需的连续判定次数。 |
 
@@ -718,7 +718,7 @@ animal,1,1,0.2773101406
 | REML **RUN CONFIGURATION**、**DATA AUDIT**、**MODEL SPECIFICATION** | 本次分析请求、读入的记录数、个体与性状数量，以及模型效应设置。 |
 | REML **RELATIONSHIP CONSTRUCTION**、**REML AND SOLVER CONFIGURATION** | 关系矩阵输入和构建过程、估计方法、迹路线及求解设置。 |
 | REML **OUTER ITERATIONS** | 组分参数、得分及其不确定性、随机迹探针数、求解工作量、相对残差和每轮耗时。NA 表示该字段不适用于本次路线或没有可用值。 |
-| REML **CONVERGENCE**、**FINAL ESTIMATES**、**OUTPUTS AND RESOURCES** | 停止原因和收敛状态、估计组分、输出路径与耗时资源。RunStatus=completed 表示计算任务已完成，StrictConverged 表示是否达到严格 REML 收敛标准。 |
+| REML **CONVERGENCE**、**FINAL ESTIMATES**、**OUTPUTS AND RESOURCES** | 停止原因和收敛状态、估计组分、输出路径与耗时资源。RunStatus=completed 表示计算任务已完成，GeneralConverged 表示点估计是否收敛，StrictConverged 表示是否达到严格 REML 收敛标准。 |
 | REML 内层求解日志 | REML 和最终解中求解的线性系统、求解路线及求解质量。 |
 | MME **PARAMETER CARD**、**INPUT DATA AND ALIGNMENT**、**MODEL SPECIFICATION** | 使用的参数卡、个体匹配结果及混合模型效应。 |
 | MME **SOLVER ROUTE AND PRECONDITIONER**、**LINEAR SOLVE**、**SOLUTION AND VALIDATION** | 所用求解器、迭代次数、残差阈值和实测残差，以及 SolveStatus。 |

@@ -32,10 +32,10 @@ Method	Iter	State	LogL_est	SE_LogL	Score	ScoreSE	ScoreBound	EtaRelStep	Probes	So
 EAI	1	evaluated	NA	NA	5.915e+00	5.136e-01	6.591e+00	3.179e-01	20	29	0	1.130e-15	no	no	accepted	0.43	0.54166312	0.05416631	1.20971430	0.33310054	0.03331005	0.74392454	0.00000000	0.00000000
 EAI	2	evaluated	NA	NA	4.254e+00	5.231e-01	4.999e+00	2.486e-01	20	29	0	3.420e-15	no	no	accepted	0.07	0.65837846	0.21965523	0.94226381	0.30939294	0.04739934	0.74107779	0.00754233	0.04997445
 EAI	3	evaluated	NA	NA	1.078e+00	5.550e-01	2.015e+00	2.923e-01	20	29	0	4.513e-15	no	no	accepted	0.06	1.12300115	0.16326204	0.62786819	0.26710995	0.07456607	0.74575655	0.07308492	0.11367806
-EAI	4	evaluated	NA	NA	2.722e-01	5.628e-01	1.298e+00	0.000e+00	20	29	0	4.653e-15	no	no	gradient_below_noise_floor	0.06	1.28033629	0.06038819	0.67434660	0.27731014	0.06218324	0.74205144	0.07545321	0.10520328
+EAI	4	evaluated	NA	NA	2.722e-01	5.628e-01	1.298e+00	0.000e+00	20	29	0	4.653e-15	yes	no	gradient_below_noise_floor	0.06	1.28033629	0.06038819	0.67434660	0.27731014	0.06218324	0.74205144	0.07545321	0.10520328
 
 [7] CONVERGENCE
-GeneralConverged                     : no
+GeneralConverged                     : yes
 StrictConverged                      : no
 ConvergenceReason                    : accepted_gradient_noise_floor_stop
 OuterIterationCount                  : 4
